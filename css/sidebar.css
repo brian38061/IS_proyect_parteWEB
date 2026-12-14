@@ -1,0 +1,26 @@
+.sidebar{position:fixed;inset:0 auto 0 0;width:248px;z-index:50;background:#fff;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:28px 16px 14px}
+.brand{display:flex;align-items:center;gap:10px;padding:0 10px 27px}
+.brand>span{font-size:23px;letter-spacing:-.8px;font-weight:750;line-height:1.2}
+.brand small{display:block;font-size:7px;letter-spacing:1.7px;font-weight:650;color:#8a9ba1;margin-top:5px}
+.workspace-label{display:flex;align-items:center;gap:10px;padding:12px;background:#f8fafb;border:1px solid var(--line);border-radius:9px;margin:0 4px 25px}
+.workspace-emblem{width:31px;height:33px;border:1px solid #dce6e8;border-radius:6px;background:#fff;color:#8a4f66;font-size:18px;font-weight:700;display:grid;place-items:center}
+.workspace-label>span:nth-child(2){font-size:12px;font-weight:650}
+.workspace-label small{display:block;font-size:10px;font-weight:400;color:var(--muted);margin-top:1px}
+.workspace-label>.icon{margin-left:auto;width:16px;color:#95a6aa}
+.sidebar-nav{overflow-y:auto;scrollbar-width:thin;flex:1}
+.nav-group{margin-bottom:21px}
+.nav-caption{font-size:8px;letter-spacing:1.6px;color:#9aa7ac;font-weight:650;padding-left:16px;margin-bottom:10px}
+.nav-link{display:flex;align-items:center;gap:12px;padding:10px 14px;font-size:12px;color:#6b7d84;border-radius:7px;margin-bottom:3px;min-height:39px;transition:background .15s,color .15s}
+.nav-link .icon{width:17px;height:17px;color:#8c9da3}
+.nav-link:hover{background:#f4f8f8;color:var(--teal)}
+.nav-link.is-active{background:var(--teal-light);color:var(--teal);font-weight:650}
+.nav-link.is-active .icon{color:var(--teal)}
+.sidebar-bottom{padding:10px 6px 0}
+.sidebar-note{display:flex;align-items:center;gap:10px;padding:13px 10px;border:1px solid #eaf0ef;border-radius:8px;color:#829692;background:#fbfdfc;font-size:10px;line-height:1.7;margin-bottom:10px}
+.sidebar-note .icon{width:22px;height:22px;color:#89aaa4}
+.logout-button{display:flex;align-items:center;gap:11px;border:0;background:transparent;color:#809299;padding:10px 12px;width:100%;font-size:11px;text-align:left;border-radius:6px}
+.logout-button .icon{width:16px;height:16px}
+.logout-button:hover{background:#faf1f0;color:#ad6962}
+.sidebar-overlay{display:none}
+@media(max-width:1200px){.sidebar{width:228px;padding-right:12px;padding-left:12px}.nav-link{font-size:11px}}
+@media(max-width:960px){.sidebar{width:248px;transform:translateX(-100%);transition:transform .2s}.sidebar-open .sidebar{transform:translateX(0)}.sidebar-open .sidebar-overlay{display:block;position:fixed;inset:0;z-index:45;background:#0d29354d;border:0;border-radius:0}.sidebar-open{overflow:hidden}}
